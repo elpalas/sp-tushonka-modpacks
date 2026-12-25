@@ -1,0 +1,33 @@
+name: Share a modpack
+description: Add your mods to the list in the app
+title: "Modpack: "
+labels: [modpack]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Up to 60 characters. To update a pack you shared before, use the same name.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What it is like to play with. Plain text, up to 500 characters.
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: File
+      description: Drop the .json file that the app saved here, and wait until the upload is done.
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Settings
+      options:
+        - label: The settings of my mods have nothing private in them, such as passwords.
+          required: true
