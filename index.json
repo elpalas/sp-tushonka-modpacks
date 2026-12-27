@@ -1,1 +1,31 @@
-{"formatVersion":1,"packs":[]}
+{
+  "formatVersion": 1,
+  "packs": [
+    {
+      "id": 1,
+      "name": "modpack de palas",
+      "author": "elpalas",
+      "authorId": 217471265,
+      "description": "modpack de palas",
+      "sptVersion": "5.0.0",
+      "revision": 1,
+      "updatedAt": "2026-12-27T18:42:41.932Z",
+      "sha256": "449f56f9a39358399daa99e6d75e66ff5ac092219280d880f70a0bee511a925a",
+      "mods": [
+        {
+          "name": "Czech Guns",
+          "version": "0.14.0"
+        },
+        {
+          "name": "FIR Fence Purchases",
+          "version": "1.2.0"
+        },
+        {
+          "name": "WTT - CommonLib",
+          "version": "4.0.0"
+        }
+      ],
+      "handMods": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "sptVersion": "5.0.0",
+  "mods": [
+    {
+      "modId": 3797,
+      "versionId": 18503,
+      "guid": "com.sptczgn.czechguns",
+      "name": "Czech Guns",
+      "version": "0.14.0",
+      "enabled": true,
+      "dependsOn": [
+        2310
+      ],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 2371,
+      "versionId": 18504,
+      "guid": "de.tosox.firfencepurchases",
+      "name": "FIR Fence Purchases",
+      "version": "1.2.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 2310,
+      "versionId": 17883,
+      "guid": "com.wtt.commonlib",
+      "name": "WTT - CommonLib",
+      "version": "4.0.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [
+        {
+          "path": "BepInEx/config/com.wtt.commonlib.cfg",
+          "content": "IyMgU2V0dGluZ3MgZmlsZSB3YXMgY3JlYXRlZCBieSBwbHVnaW4gV1RULUNsaWVudENvbW1vbkxpYiB2NC4wLjANCiMjIFBsdWdpbiBHVUlEOiBjb20ud3R0LmNvbW1vbmxpYg0KDQpbRmFjZUNhcmRdDQoNCiMjIFZvbHVtZSBmb3IgdGhlIEZhY2VDYXJkIGN1c3RvbSBhdWRpbw0KIyBTZXR0aW5nIHR5cGU6IFNpbmdsZQ0KIyBEZWZhdWx0IHZhbHVlOiAwLjA2DQojIEFjY2VwdGFibGUgdmFsdWUgcmFuZ2U6IEZyb20gMCB0byAxDQpNdXNpYyBWb2x1bWUgPSAwLjA2DQoNCltHZW5lcmFsXQ0KDQojIyBFbmFibGUgRGV2ZWxvcGVyIE1vZGUgYW5kIFJFU1RBUlQgWU9VUiBHQU1FIHRvIGFjY2VzcyB6b25lIGVkaXRvciBhbmQgc3RhdGljIHNwYXduIHN5c3RlbSB0b29scw0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogZmFsc2UNCkRldmVsb3BlciBNb2RlID0gZmFsc2UNCg0KW0d5bSBSYWRpb10NCg0KIyMgRW5hYmxlL2Rpc2FibGUgY3VzdG9tIGF1ZGlvIGZvciB0aGUgR3ltIHJhZGlvDQojIFNldHRpbmcgdHlwZTogQm9vbGVhbg0KIyBEZWZhdWx0IHZhbHVlOiB0cnVlDQpFbmFibGVkID0gdHJ1ZQ0KDQojIyBWb2x1bWUgZm9yIHRoZSBHeW0gUmFkaW8gY3VzdG9tIGF1ZGlvKQ0KIyBTZXR0aW5nIHR5cGU6IFNpbmdsZQ0KIyBEZWZhdWx0IHZhbHVlOiAwLjYNCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDENCkd5bSBSYWRpbyBWb2x1bWUgPSAwLjYNCg0KIyMgUGVyY2VudGFnZSBjaGFuY2UgdG8gcmVwbGFjZSBneW0gcmFkaW8gYXVkaW8gKDAtMTAwKQ0KIyBTZXR0aW5nIHR5cGU6IFNpbmdsZQ0KIyBEZWZhdWx0IHZhbHVlOiAxMA0KIyBBY2NlcHRhYmxlIHZhbHVlIHJhbmdlOiBGcm9tIDAgdG8gMTAwDQpSZXBsYWNlbWVudCBDaGFuY2UgPSAxMA0KDQojIyBQbGF5IGN1c3RvbSBhdWRpbyB3aGVuIGZpcnN0IGVudGVyaW5nIGhpZGVvdXQNCiMgU2V0dGluZyB0eXBlOiBCb29sZWFuDQojIERlZmF1bHQgdmFsdWU6IHRydWUNClBsYXkgT24gRmlyc3QgRW50cmFuY2UgPSB0cnVlDQoNCltSZXN0IFNwYWNlIFJhZGlvXQ0KDQojIyBFbmFibGUvZGlzYWJsZSBjdXN0b20gYXVkaW8gZm9yIHRoZSBSZXN0IFNwYWNlIHJhZGlvDQojIFNldHRpbmcgdHlwZTogQm9vbGVhbg0KIyBEZWZhdWx0IHZhbHVlOiB0cnVlDQpFbmFibGVkID0gdHJ1ZQ0KDQojIyBWb2x1bWUgZm9yIHRoZSBSZXN0IFNwYWNlIFJhZGlvIGN1c3RvbSBhdWRpbykNCiMgU2V0dGluZyB0eXBlOiBTaW5nbGUNCiMgRGVmYXVsdCB2YWx1ZTogMC42DQojIEFjY2VwdGFibGUgdmFsdWUgcmFuZ2U6IEZyb20gMCB0byAxDQpSZXN0IFNwYWNlIFJhZGlvIFZvbHVtZSA9IDAuNg0KDQojIyBQZXJjZW50YWdlIGNoYW5jZSB0byByZXBsYWNlIHJlc3Qgc3BhY2UgcmFkaW8gYXVkaW8gKDAtMTAwKQ0KIyBTZXR0aW5nIHR5cGU6IFNpbmdsZQ0KIyBEZWZhdWx0IHZhbHVlOiAxMA0KIyBBY2NlcHRhYmxlIHZhbHVlIHJhbmdlOiBGcm9tIDAgdG8gMTAwDQpSZXBsYWNlbWVudCBDaGFuY2UgPSAxMA0KDQojIyBQbGF5IGN1c3RvbSBhdWRpbyB3aGVuIGZpcnN0IGVudGVyaW5nIGhpZGVvdXQNCiMgU2V0dGluZyB0eXBlOiBCb29sZWFuDQojIERlZmF1bHQgdmFsdWU6IHRydWUNClBsYXkgT24gRmlyc3QgRW50cmFuY2UgPSB0cnVlDQoNCg=="
+        }
+      ],
+      "leftOut": []
+    }
+  ],
+  "handMods": []
+}
