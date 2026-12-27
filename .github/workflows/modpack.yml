@@ -2,35 +2,19 @@ name: Modpack
 
 on:
   issues:
-    types: [opened, edited, labeled]
+    types: [opened, edited, reopened]
 
-# One at a time, because every published pack changes the same list.
+# One run at a time for each issue. Different packs can be published at the same time.
 concurrency:
-  group: modpack
+  group: modpack-${{ github.event.issue.number }}
 
 permissions: {}
 
 jobs:
-  check:
-    if: >-
-      github.event.action != 'labeled' && github.event.issue.state == 'open'
-      && contains(github.event.issue.labels.*.name, 'modpack')
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: read
-      issues: write
-    steps:
-      - uses: actions/checkout@v7
-      - run: node scripts/modpack.mjs check
-        env:
-          GH_TOKEN: ${{ github.token }}
-
-  # Only people with access to this repository can add labels.
   publish:
     if: >-
-      github.event.action == 'labeled' && github.event.label.name == 'approved'
-      && github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'modpack')
+      github.event.issue.state == 'open'
+      && contains(github.event.issue.labels.*.name, 'modpack')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

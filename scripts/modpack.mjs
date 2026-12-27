@@ -1,4 +1,4 @@
-// Checks a shared modpack from an issue, and publishes it once the issue is approved.
+// Checks a shared modpack from an issue, and publishes it when the check passes.
 // Everything in the issue and its file comes from a stranger, so nothing from it is ever run or used as a path.
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -92,57 +92,59 @@ async function download(link) {
   return bytes;
 }
 
-async function main(action) {
+const git = (...args) => execFileSync('git', args, { stdio: 'inherit' });
+
+function publish(form, setup, bytes, issue) {
+  const sha256 = createHash('sha256').update(bytes).digest('hex');
+  git('config', 'user.name', 'github-actions[bot]');
+  git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
+  // Another pack can be published at the same time, so a refused push starts over from the newest list.
+  for (let attempt = 1; ; attempt++) {
+    git('fetch', 'origin', 'main');
+    git('reset', '--hard', 'origin/main');
+    const { pack, index } = addPack(JSON.parse(readFileSync('index.json', 'utf8')), {
+      ...form, setup, sha256, author: issue.user.login, authorId: issue.user.id, now: new Date().toISOString(),
+    });
+    mkdirSync(`packs/${pack.id}`, { recursive: true });
+    writeFileSync(`packs/${pack.id}/setup.json`, bytes);
+    writeFileSync('index.json', JSON.stringify(index, null, 2) + '\n');
+    git('add', 'index.json', `packs/${pack.id}/setup.json`);
+    git('commit', '-m', `Publish pack ${pack.id}, revision ${pack.revision}`);
+    try {
+      git('push', 'origin', 'HEAD:main');
+      return pack;
+    } catch (error) {
+      if (attempt === 5) throw error;
+    }
+  }
+}
+
+function summary(pack, setup) {
+  const settings = setup.mods.flatMap((m) => m.settings);
+  return [
+    `Published **${quoted(pack.name)}** for SPT ${pack.sptVersion}, ${pack.revision === 1 ? 'a new pack' : `update ${pack.revision - 1}`}. It shows up in the app within a few minutes.`,
+    '', `Mods (${pack.mods.length}):`,
+    ...setup.mods.slice(0, 200).map((m) => `- ${quoted(`${m.name} ${m.version}`)} (sp-mod.com id ${m.modId})`),
+    ...(pack.handMods.length ? ['', 'Not included, because they were added by hand:', ...pack.handMods.slice(0, 50).map((n) => `- ${quoted(n)}`)] : []),
+    '', `Changed settings (${settings.length}):`,
+    ...settings.slice(0, 200).map((s) => `- ${quoted(s.path)}`),
+  ].join('\n').slice(0, 60_000);
+}
+
+async function main() {
   const { issue } = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
   const say = (body) => api(`/issues/${issue.number}/comments`, 'POST', { body });
   try {
     const form = readForm(issue.body);
     const bytes = await download(form.link);
     const setup = readSetup(bytes);
-    const sha256 = createHash('sha256').update(bytes).digest('hex');
-    const current = JSON.parse(readFileSync('index.json', 'utf8'));
-    const { pack, index } = addPack(current, {
-      ...form, setup, sha256, author: issue.user.login, authorId: issue.user.id, now: new Date().toISOString(),
-    });
-    // Ties an approval to what the summary showed.
-    const mark = `<!-- checked ${createHash('sha256').update(JSON.stringify([form.name, form.description, sha256])).digest('hex')} -->`;
-    if (action === 'check') {
-      const settings = setup.mods.flatMap((m) => m.settings);
-      await say([
-        mark,
-        `**${quoted(pack.name)}** for SPT ${pack.sptVersion}, ${pack.revision === 1 ? 'a new pack' : `update ${pack.revision}`}.`,
-        `Mods (${pack.mods.length}):`,
-        ...setup.mods.slice(0, 200).map((m) => `- ${quoted(`${m.name} ${m.version}`)} (sp-mod.com id ${m.modId})`),
-        ...(pack.handMods.length ? ['', 'Not included, because they were added by hand:', ...pack.handMods.slice(0, 50).map((n) => `- ${quoted(n)}`)] : []),
-        '', `Changed settings (${settings.length}):`,
-        ...settings.slice(0, 200).map((s) => `- ${quoted(s.path)}`),
-        '', 'It is waiting for approval.',
-      ].join('\n').slice(0, 60_000));
-      return;
-    }
-
-    const comments = await api(`/issues/${issue.number}/comments?per_page=100`);
-    const last = comments.filter((c) => c.user.login === 'github-actions[bot]' && c.body.startsWith('<!-- checked ')).at(-1);
-    if (!last?.body.startsWith(mark)) {
-      throw new Rejected('This changed after it was checked. Look at the new summary, then remove the `approved` label and add it again.');
-    }
-
-    mkdirSync(`packs/${pack.id}`, { recursive: true });
-    writeFileSync(`packs/${pack.id}/setup.json`, bytes);
-    writeFileSync('index.json', JSON.stringify(index, null, 2) + '\n');
-    const git = (...args) => execFileSync('git', args, { stdio: 'inherit' });
-    git('config', 'user.name', 'github-actions[bot]');
-    git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
-    git('add', 'index.json', `packs/${pack.id}/setup.json`);
-    git('commit', '-m', `Publish pack ${pack.id}, revision ${pack.revision}`);
-    git('push');
-    await say('Published. It shows up in the app within a few minutes.');
+    await say(summary(publish(form, setup, bytes, issue), setup));
     await api(`/issues/${issue.number}`, 'PATCH', { state: 'closed', state_reason: 'completed' });
   } catch (error) {
     if (!(error instanceof Rejected)) throw error;
-    await say(`This can't be published yet. ${error.message}`);
+    await say(`This can't be published yet. ${error.message} Edit this issue to try again.`);
     process.exitCode = 1;
   }
 }
 
-if (['check', 'publish'].includes(process.argv[2])) await main(process.argv[2]);
+if (process.argv[2] === 'publish') await main();
