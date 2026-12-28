@@ -1,0 +1,145 @@
+{
+  "formatVersion": 1,
+  "sptVersion": "5.0.0",
+  "mods": [
+    {
+      "modId": 2523,
+      "versionId": 17847,
+      "guid": "com.acidphantasm.bosseshavegpcoins",
+      "name": "Bosses Have Gp Coins",
+      "version": "2.0.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 1539,
+      "versionId": 17848,
+      "guid": "com.acidphantasm.bosseshavelegamedals",
+      "name": "Bosses Have Lega Medals",
+      "version": "3.0.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 3666,
+      "versionId": 17947,
+      "guid": "com.acidphantasm.bosseshavetarcoins",
+      "name": "Bosses Have TarCoins",
+      "version": "1.0.1",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 2543,
+      "versionId": 18336,
+      "guid": "mattexe.bossnotifier",
+      "name": "BossNotifier ",
+      "version": "2.0.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [
+        {
+          "path": "BepInEx/config/Mattexe.BossNotifier.cfg",
+          "content": "IyMgU2V0dGluZ3MgZmlsZSB3YXMgY3JlYXRlZCBieSBwbHVnaW4gQm9zc05vdGlmaWVyIHYyLjAuMA0KIyMgUGx1Z2luIEdVSUQ6IE1hdHRleGUuQm9zc05vdGlmaWVyDQoNClsxLiBHZW5lcmFsXQ0KDQojIyBLZXkgdG8gc2hvdyBib3NzIG5vdGlmaWNhdGlvbnMuIFNldCBpdCB0byBOb25lIHRvIGRpc2FibGUgdGhlIGhvdGtleS4NCiMgU2V0dGluZyB0eXBlOiBLZXlib2FyZFNob3J0Y3V0DQojIERlZmF1bHQgdmFsdWU6IE8NCktleWJvYXJkIFNob3J0Y3V0ID0gTw0KDQojIyBTaG93IGJvc3Mgbm90aWZpY2F0aW9ucyBvbiByYWlkIHN0YXJ0Lg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KU2hvdyBCb3NzZXMgb24gUmFpZCBTdGFydCA9IHRydWUNCg0KIyMgU2VuZCB0aGUgJ2RldGVjdGVkIGluIHlvdXIgdmljaW5pdHknIG5vdGlmaWNhdGlvbiBvbmx5IG9uY2UgYSBib3NzIGlzIHdpdGhpbiB0aGlzIG1hbnkgbWV0ZXJzIG9mIHlvdS4gMCA9IGFzIHNvb24gYXMgaXQgc3Bhd25zLCBhbnl3aGVyZSBvbiB0aGUgbWFwLg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDANCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDUwMA0KRGV0ZWN0aW9uIFJhbmdlID0gMA0KDQojIyBBbHNvIHJlcG9ydCB0aGUgQlRSIChsb2NhdGVkL2VsaW1pbmF0ZWQpIGFuZCBnaXZlIGl0IGEgbWFya2VyLg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogZmFsc2UNClRyYWNrIEJUUiA9IGZhbHNlDQoNClsyLiBJbnRlbCBDZW50ZXIgVW5sb2NrcyAoNCBtZWFucyBEaXNhYmxlZCldDQoNCiMjIExldmVsIHRvIHVubG9jayBwbGFpbiBub3RpZmljYXRpb25zIGF0Lg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDANCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDQNCjEuIEludGVsIENlbnRlciBMZXZlbCBSZXF1aXJlbWVudCA9IDANCg0KIyMgVW5sb2NrcyBzaG93aW5nIGJvc3Mgc3Bhd24gbG9jYXRpb24gaW4gbm90aWZpY2F0aW9uLg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDANCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDQNCjIuIEludGVsIENlbnRlciBMb2NhdGlvbiBMZXZlbCBSZXF1aXJlbWVudCA9IDANCg0KIyMgVW5sb2NrcyBzaG93aW5nIGJvc3MgZGV0ZWN0ZWQgbm90aWZpY2F0aW9uLiAoV2hlbiB5b3UgZ2V0IG5lYXIgYSBib3NzKQ0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDANCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDQNCjMuIEludGVsIENlbnRlciBEZXRlY3Rpb24gUmVxdWlyZW1lbnQgPSAwDQoNClszLiBCb3NzIE1hcmtlcnNdDQoNCiMjIFNob3cgM0QgbWFya2VycyBhYm92ZSBib3NzIGhlYWRzLg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KMS4gRW5hYmxlIE1hcmtlcnMgPSB0cnVlDQoNCiMjIEtleSB0byB0b2dnbGUgbWFya2VyIHZpc2liaWxpdHkuIFNldCBpdCB0byBOb25lIHRvIGRpc2FibGUgdGhlIGhvdGtleS4NCiMgU2V0dGluZyB0eXBlOiBLZXlib2FyZFNob3J0Y3V0DQojIERlZmF1bHQgdmFsdWU6IFANCjIuIFRvZ2dsZSBNYXJrZXJzIEtleSA9IFANCg0KIyMgSWYgZW5hYmxlZCwgbWFya2VycyBhcmUgdmlzaWJsZSB0aHJvdWdoIHdhbGxzLiBJZiBkaXNhYmxlZCwgbWFya2VycyBvbmx5IHNob3cgd2hlbiB5b3UgaGF2ZSBsaW5lIG9mIHNpZ2h0IHRvIHRoZSBib3NzLg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KMy4gU2hvdyBUaHJvdWdoIFdhbGxzID0gdHJ1ZQ0KDQojIyBDaGFyYWN0ZXIgdG8gZGlzcGxheSBhcyBtYXJrZXIuDQojIFNldHRpbmcgdHlwZTogU3RyaW5nDQojIERlZmF1bHQgdmFsdWU6IOKWvA0KIyBBY2NlcHRhYmxlIHZhbHVlczog4pa8LCDilr0sIOKGkywg4pePLCDil4YsIOKYhSwg4pigLCDil4ksIOKWsg0KNC4gTWFya2VyIENoYXJhY3RlciA9IOKWvA0KDQojIyBTaG93IGJvc3MgbmFtZSBvbiBtYXJrZXIuDQojIFNldHRpbmcgdHlwZTogQm9vbGVhbg0KIyBEZWZhdWx0IHZhbHVlOiB0cnVlDQo1LiBTaG93IEJvc3MgTmFtZSA9IHRydWUNCg0KIyMgU2hvdyBkaXN0YW5jZSB0byBib3NzIG9uIG1hcmtlci4NCiMgU2V0dGluZyB0eXBlOiBCb29sZWFuDQojIERlZmF1bHQgdmFsdWU6IHRydWUNCjYuIFNob3cgRGlzdGFuY2UgPSB0cnVlDQoNCiMjIEZvbnQgc2l6ZSBvZiB0aGUgbWFya2VyLg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDY0DQojIEFjY2VwdGFibGUgdmFsdWUgcmFuZ2U6IEZyb20gMzIgdG8gMTI4DQo3LiBNYXJrZXIgU2l6ZSA9IDY0DQoNCiMjIE1heGltdW0gZGlzdGFuY2UgKG1ldGVycykgdG8gc2hvdyBtYXJrZXJzLg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDIwMA0KIyBBY2NlcHRhYmxlIHZhbHVlIHJhbmdlOiBGcm9tIDUwIHRvIDUwMA0KMTAuIFZpc2liaWxpdHkgRGlzdGFuY2UgPSAyMDANCg0KIyMgQ29sb3Igb2YgYm9zcyBtYXJrZXJzIChyZWQgYnkgZGVmYXVsdCkuDQojIFNldHRpbmcgdHlwZTogQ29sb3INCiMgRGVmYXVsdCB2YWx1ZTogRkYwMDAwRkYNCjExLiBNYXJrZXIgQ29sb3IgPSBGRjAwMDBGRg0KDQojIyBIaWRlIGEgbWFya2VyIG9uY2UgaXRzIGJvc3MgaXMgY2xvc2VyIHRoYW4gdGhpcyBtYW55IG1ldGVycywgc28geW91IGtub3cgcm91Z2hseSB3aGVyZSBib3NzZXMgYXJlIHdpdGhvdXQgc2VlaW5nIGV2ZXJ5IG1vdmUgdXAgY2xvc2UuIDAgPSBuZXZlciBoaWRlLg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDANCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDE1MA0KMTIuIEhpZGUgV2l0aGluIERpc3RhbmNlID0gMA0KDQojIyBBbHNvIHB1dCBhIG1hcmtlciBvbiBib3NzIGd1YXJkcyAoZm9sbG93ZXJzKS4gR3VhcmRzIG5ldmVyIGFwcGVhciBpbiBub3RpZmljYXRpb25zLg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogZmFsc2UNCjEzLiBTaG93IEd1YXJkIE1hcmtlcnMgPSBmYWxzZQ0KDQojIyBDb2xvciBvZiBndWFyZCBtYXJrZXJzLg0KIyBTZXR0aW5nIHR5cGU6IENvbG9yDQojIERlZmF1bHQgdmFsdWU6IEZGOEMwMEZGDQoxNC4gR3VhcmQgTWFya2VyIENvbG9yID0gRkY4QzAwRkYNCg0K"
+        }
+      ],
+      "leftOut": []
+    },
+    {
+      "modId": 2371,
+      "versionId": 18504,
+      "guid": "de.tosox.firfencepurchases",
+      "name": "FIR Fence Purchases",
+      "version": "1.2.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 1619,
+      "versionId": 17849,
+      "guid": "wtf.archangel.lotsoflootredux",
+      "name": "Lots of Loot Redux",
+      "version": "5.0.0",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [],
+      "leftOut": []
+    },
+    {
+      "modId": 3676,
+      "versionId": 18100,
+      "guid": "com.dsh.nopmctruce",
+      "name": "No Pmc Truce",
+      "version": "2.3.2",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [
+        {
+          "path": "BepInEx/config/com.dsh.nopmctruce.cfg",
+          "content": "IyMgU2V0dGluZ3MgZmlsZSB3YXMgY3JlYXRlZCBieSBwbHVnaW4gTm8gUE1DIFRydWNlIHYyLjMuMg0KIyMgUGx1Z2luIEdVSUQ6IGNvbS5kc2gubm9wbWN0cnVjZQ0KDQpbMS4gQ29yZSBGaXggfCDmoLjlv4Pkv67lpI1dDQoNCiMjIExlZ2FjeSBjb21wYXRpYmlsaXR5IGZhbGxiYWNrOiByZXN0b3JlcyBQTUMgSW5mby5TaWRlIGZyb20gU2F2YWdlIHRvIEJlYXIgLyBVc2VjLgojIyBPZmZpY2lhbCA1LjB4LWRldiBidWlsZHMgc2luY2UgMjAyNi0xMi0xMCBhbHJlYWR5IGluY2x1ZGUgUG1jQm90U2lkZVBhdGNoLCBzbyBrZWVwIHRoaXMgZmFsc2UgdG8gYXZvaWQgb3ZlcmxhcHBpbmc7CiMjIG9ubHkgZW5hYmxlIGl0IGZvciBvbGRlciBidWlsZHMgd2l0aG91dCB0aGUgU2lkZSBmaXggKDQuMS42IC8gYnVpbGRzIHdpdGhvdXQgdGhlIG9mZmljaWFsIHBhdGNoKS4KIyMgT3RoZXJ3aXNlIGxheWVycyAyIGFuZCAzIHdpbGwgbm90IHdvcmssIGJlY2F1c2UgdGFyZ2V0IFNpZGU9U2F2YWdlIGZhbGxzIGJhY2sgdG8gV2Fybi4KIyMg44CQ5Lit5paH44CR5pen54mI5YW85a655YWc5bqV77ya5oqKIFBNQyDnmoQgSW5mby5TaWRlIOS7jiBTYXZhZ2Ug6L+Y5Y6f5oiQIEJlYXIgLyBVc2Vj44CCCiMjIDUuMHgtZGV277yIMjAyNi0xMi0xMCDotbfvvInnmoTlrpjmlrnljIXlt7LlkKsgUG1jQm90U2lkZVBhdGNo77yM6buY6K6k5bqU5L+d5oyBIGZhbHNlIOmBv+WFjemHjeWkje+8mwojIyDlj6rmnInmkK3phY3mnKrkv67lpI0gU2lkZSDnmoTml6fniYjvvIg0LjEuNiAvIOacquaJk+WumOaWueihpeS4geeahOWMhe+8ieaXtuaJjemcgOW8gOWQr++8jAojIyDlkKbliJnnrKwgMuOAgTMg5bGC55qE5pWM5oSP5L+u5q2j5Lya5Zug55uu5qCHIFNpZGU9U2F2YWdlIOiQveWIsCBXYXJuIOiAjOWkseaViOOAgg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogZmFsc2UNCkVuYWJsZVNpZGVSZXN0b3JlID0gZmFsc2UNCg0KIyMgRW5hYmxlcyBjcm9zcy1mYWN0aW9uIGhvc3RpbGl0eSwgc2FtZS1mYWN0aW9uIGhvc3RpbGl0eSBhbmQgcmVsYXRpb25zaGlwIGZpeGVzLgojIyBXaGVuIGRpc2FibGVkLCBvbmx5IHRoZSBzZXJ2ZXIncyBvcmlnaW5hbCBob3N0aWxpdHkgdGFibGUgaXMgdXNlZC4KIyMg44CQ5Lit5paH44CR5YWB6K6444CM6Leo6JCl5pWM5oSP44CN44CM5ZCM6JCl5pWM5oSP44CN44CM5YWz57O75L+u5q2j44CN5ZCE6aG555Sf5pWI44CCCiMjIOWFs+mXreWQjuWPqueUqOacjeWKoeerr+S4i+WPkeeahOWOn+Wni+aVjOaEj+ihqOOAgg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KRW5hYmxlSG9zdGlsaXR5VHVuaW5nID0gdHJ1ZQ0KDQpbMi4gQ3Jvc3MtRmFjdGlvbiBIb3N0aWxpdHkgfCDot6jokKXmlYzmhI8gKFVTRUMgPC0+IEJFQVIpXQ0KDQojIyBIb3cgVVNFQyBhbmQgQkVBUiB0cmVhdCBlYWNoIG90aGVyLgojIyBSZXNwZWN0QmFja2VuZCA9IHVzZSB0aGUgc2VydmVyJ3Mgb3JpZ2luYWwgdmFsdWUsIG5vIG92ZXJyaWRlOwojIyBDaGFuY2VkID0gcm9sbCBhZ2FpbnN0IENoYW5jZSBiZWxvdzsKIyMgQWx3YXlzRW5lbWllcyA9IGFsd2F5cyBob3N0aWxlLCBmaWdodCBvbiBzaWdodCAobW9zdCBpbnRlbnNlKS4KIyMg44CQ5Lit5paH44CRVVNFQyDkuI4gQkVBUiDkuYvpl7TnmoTmlYzlr7nmlrnlvI/jgIIKIyMgUmVzcGVjdEJhY2tlbmQgPSDlrozlhajmjInmnI3liqHnq6/ljp/lgLzvvIzkuI3lgZrku7vkvZXopobnm5bvvJsKIyMgQ2hhbmNlZCA9IOaMieS4i+mdoueahCBDaGFuY2Ug5o636aqw77ybCiMjIEFsd2F5c0VuZW1pZXMgPSDml6DmnaHku7bmlYzlr7nvvIzop4HpnaLlsLHmiZPvvIjmnIDmv4Dng4jvvInjgIINCiMgU2V0dGluZyB0eXBlOiBTdHJpbmcNCiMgRGVmYXVsdCB2YWx1ZTogQWx3YXlzRW5lbWllcw0KIyBBY2NlcHRhYmxlIHZhbHVlczogUmVzcGVjdEJhY2tlbmQsIENoYW5jZWQsIEFsd2F5c0VuZW1pZXMNCkJlaGF2aW91ciA9IEFsd2F5c0VuZW1pZXMNCg0KIyMgQ3Jvc3MtZmFjdGlvbiBob3N0aWxpdHkgcHJvYmFiaWxpdHkgKHBlcmNlbnQpIHdoZW4gQmVoYXZpb3VyID0gQ2hhbmNlZC4KIyMgLTEgPSBubyBvdmVycmlkZSwgdXNlIHNlcnZlciB2YWx1ZSAoQ3VzdG9tcy9Xb29kcyAyNSwgTGlnaHRob3VzZSAzNSwgSW50ZXJjaGFuZ2UvU3RyZWV0cyAxNSwgTGFieXJpbnRoIDc1KTsKIyMgMCA9IG5ldmVyIGF0dGFjayBlYWNoIG90aGVyOyAxMDAgPSBhbHdheXMgYXR0YWNrIGVhY2ggb3RoZXIuCiMjIElnbm9yZWQgd2hlbiBCZWhhdmlvdXIgaXMgQWx3YXlzRW5lbWllcyBvciBSZXNwZWN0QmFja2VuZC4KIyMg44CQ5Lit5paH44CR5b2TIEJlaGF2aW91ciA9IENoYW5jZWQg5pe255qE6Leo6JCl5pWM5a+55qaC546H77yI55m+5YiG5q+U77yJ44CCCiMjIC0xID0g5LiN5bmy6aKE77yM5rK/55So5pyN5Yqh56uv5Y6f5YC877yI5rW35YWzL+ajruaelyAyNeOAgeeBr+WhlCAzNeOAgeeri+S6pOahpS/ooZfljLogMTXjgIHov7flrqsgNzXvvInvvJsKIyMgMCA9IOawuOS4jeS6kuebuOaUu+WHu++8mzEwMCA9IOW/heeEtuS6kuebuOaUu+WHu+OAggojIyBCZWhhdmlvdXIg5Li6IEFsd2F5c0VuZW1pZXMg5oiWIFJlc3BlY3RCYWNrZW5kIOaXtuatpOmhueS4jei1t+S9nOeUqOOAgg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IC0xDQojIEFjY2VwdGFibGUgdmFsdWUgcmFuZ2U6IEZyb20gLTEgdG8gMTAwDQpDaGFuY2UgPSAtMQ0KDQpbMy4gU2FtZS1GYWN0aW9uIEhvc3RpbGl0eSB8IOWQjOiQpeaVjOaEjyAoVVNFQyA8LT4gVVNFQyAvIEJFQVIgPC0+IEJFQVIpXQ0KDQojIyBMZXRzIFBNQ3Mgb2YgdGhlIHNhbWUgZmFjdGlvbiBidXQgaW4gZGlmZmVyZW50IHNxdWFkcyBhdHRhY2sgZWFjaCBvdGhlci4KIyMgVmFuaWxsYSB0cmVhdHMgc2FtZS1mYWN0aW9uIFBNQ3MgYXMgZnJpZW5kbHkgZm9yZXZlcjsgZW5hYmxpbmcgdGhpcyBtYWtlcyB0aGVtIHJvbGwgYWdhaW5zdCB0aGUgY2hhbmNlIGJlbG93LgojIyBNZW1iZXJzIG9mIHRoZSBzYW1lIHNxdWFkIGFyZSBub3QgYWZmZWN0ZWQuCiMjIOOAkOS4reaWh+OAkeiuqeWQjOmYteiQpeOAgeS9huWxnuS6juS4jeWQjOWwj+mYn+eahCBQTUMg5LmL6Ze05Lmf5Y+v6IO95LqS55u45pS75Ye744CCCiMjIOWOn+eJiOiuvuiuoemHjOWQjOmYteiQpeawuOi/nOaYr+WPi+WGm++8iFVTRUMg6KeBIFVTRUMg5LiN5omT77yJ77yM5byA5ZCv5ZCO5pS55Li65oyJ5LiL6Z2i55qE5qaC546H5Yik5a6a44CCCiMjIOWQjOS4gOWwj+mYn+WGhemDqOeahOaIkOWRmOS4jeS8muiiq+i/meadoeW9seWTjeOAgg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KRW5hYmxlU2FtZUZhY3Rpb24gPSB0cnVlDQoNCiMjIFNhbWUtZmFjdGlvbiBob3N0aWxpdHkgcHJvYmFiaWxpdHkgKHBlcmNlbnQpLCBpbmRlcGVuZGVudCBvZiB0aGUgY3Jvc3MtZmFjdGlvbiBjaGFuY2UuCiMjIC0xID0gbm8gb3ZlcnJpZGUgKHZhbmlsbGE6IHNhbWUtZmFjdGlvbiBuZXZlciBmaWdodHMgZWFjaCBvdGhlcik7CiMjIDAgPSBuZXZlciBhdHRhY2s7IDEwMCA9IGFsd2F5cyBhdHRhY2suCiMjIEZvciB2YW5pbGxhIGZlZWwgc2V0IC0xIG9yIGRpc2FibGUgdGhlIHRvZ2dsZSBhYm92ZS4KIyMg44CQ5Lit5paH44CR5ZCM6Zi16JCl5LmL6Ze055qE5LqS55u45pWM5a+55qaC546H77yI55m+5YiG5q+U77yJ77yM5LiO6Leo6JCl5qaC546H5a6M5YWo54us56uL44CCCiMjIC0xID0g5LiN5bmy6aKE77yI5L+d5oyB5Y6f54mI5ZCM6JCl5rC45LiN5LqS5omT77yJ77ybCiMjIDAgPSDmsLjkuI3mlLvlh7vvvJsxMDAgPSDlv4XnhLbkupLnm7jmlLvlh7vjgIIKIyMg5oOz5L+d55WZ5Y6f54mI5omL5oSf5bCx6K6+IC0xIOaIluWFs+aOieS4iumdoueahOW8gOWFs+OAgg0KIyBTZXR0aW5nIHR5cGU6IEludDMyDQojIERlZmF1bHQgdmFsdWU6IDEwMA0KIyBBY2NlcHRhYmxlIHZhbHVlIHJhbmdlOiBGcm9tIC0xIHRvIDEwMA0KU2FtZUZhY3Rpb25DaGFuY2UgPSAxMDANCg0KWzQuIFJlbGF0aW9uc2hpcCBGaXhlcyB8IOWFs+ezu+S/ruato10NCg0KIyMgUmVtb3ZlcyBvcHBvc2luZyBQTUNzIGZyb20gdGhlIE5ldXRyYWwgbGlzdC4KIyMgTmV1dHJhbCB0YWtlcyBwcmlvcml0eSBvdmVyIHByb2JhYmlsaXR5OyBzdGF5aW5nIGluIE5ldXRyYWwgbWVhbnMgdGhleSBuZXZlciBmaWdodC4KIyMg44CQ5Lit5paH44CR5oqK5a+55omLIFBNQyDku44gTmV1dHJhbO+8iOS4reeri++8ieWIl+ihqOmHjOenu+mZpOOAggojIyDkuK3nq4vkvJjlhYjnuqfpq5jkuo7mpoLnjofvvIznlZnlnKggTmV1dHJhbCDph4zkvJrlr7zoh7TmsLjov5zkuI3miZPjgIINCiMgU2V0dGluZyB0eXBlOiBCb29sZWFuDQojIERlZmF1bHQgdmFsdWU6IHRydWUNClJlbW92ZVBtY0Zyb21OZXV0cmFsID0gdHJ1ZQ0KDQojIyBSZW1vdmVzIG9wcG9zaW5nIFBNQ3MgZnJvbSB0aGUgQWx3YXlzRnJpZW5kcyBsaXN0LgojIyBBbHdheXNGcmllbmRzIGhhcyB0aGUgaGlnaGVzdCBwcmlvcml0eTsgbGVhdmluZyB0aGVtIHRoZXJlIG1ha2VzIGFueSBmaWdodCBpbXBvc3NpYmxlLgojIyDjgJDkuK3mlofjgJHmiorlr7nmiYsgUE1DIOS7jiBBbHdheXNGcmllbmRz77yI5rC46L+c5Y+L5aW977yJ5YiX6KGo6YeM56e76Zmk44CCCiMjIOWPi+WlveS8mOWFiOe6p+acgOmrmO+8jOeVmeedgOWwsee7neaXoOWPr+iDveS6pOeBq+OAgg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KUmVtb3ZlUG1jRnJvbUFsd2F5c0ZyaWVuZHMgPSB0cnVlDQoNCiMjIEtlZXBzIFBNQ3MgZnJpZW5kbHkgd2l0aCB0aGUgWnJ5YWNoaXkgZ3JvdXAgKGJvc3NacnlhY2hpeSAvIGZvbGxvd2VyWnJ5YWNoaXkgLyByZWxhdGVkIGV2ZW50IHJvbGVzKS4KIyMgV2hlbiBkaXNhYmxlZCB0aG9zZSByb2xlcyBhcmUgYWxzbyByZW1vdmVkIGZyb20gdGhlIGZyaWVuZGx5IGxpc3QgYW5kIFBNQ3Mgd2lsbCBmaWdodCB0aGUgTGlnaHRob3VzZSBndWFyZHMuCiMjIOOAkOS4reaWh+OAkeS/neaMgSBQTUMg5LiOIFpyeWFjaGl5IOezu++8iGJvc3NacnlhY2hpeSAvIGZvbGxvd2VyWnJ5YWNoaXkgLyDnm7jlhbPkuovku7bop5LoibLvvInnmoTlj4vlpb3lhbPns7vjgIIKIyMg5YWz6Zet5ZCO6L+Z5Lqb6KeS6Imy5Lmf5Lya6KKr5LuO5Y+L5aW95YiX6KGo6YeM5riF5o6J77yMUE1DIOS8muWSjOeBr+WhlOWuiOWNq+aJk+i1t+adpeOAgg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KS2VlcFpyeWFjaGl5RnJpZW5kbHkgPSB0cnVlDQoNCls1LiBEaWFnbm9zdGljcyB8IOiviuaWrV0NCg0KIyMgTG9nIGVhY2ggcGF0Y2ggc2l0ZSBvbiBmaXJzdCBoaXQsIGFuZCBldmVyeSBTaWRlIHJlc3RvcmUgLyBob3N0aWxpdHkgdGFibGUgY2hhbmdlIChmb3IgdHJvdWJsZXNob290aW5nOyBjYW4gc3RheSBvZmYgbm9ybWFsbHkpLgojIyDjgJDkuK3mlofjgJHmr4/kuKrooaXkuIHngrnpppbmrKHlkb3kuK3pg73miZPkuIDooYzvvIzkuJTmr4/mrKHov5jljp8gU2lkZSAvIOS/ruato+aVjOaEj+ihqOmDveaJk+aXpeW/l++8iOaOkuafpeeUqO+8jOaXpeW4uOWPr+WFs+mXre+8ieOAgg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogZmFsc2UNClZlcmJvc2UgPSBmYWxzZQ0KDQo="
+        }
+      ],
+      "leftOut": []
+    },
+    {
+      "modId": 3669,
+      "versionId": 18521,
+      "guid": "com.fums.seasonsrestored",
+      "name": "Seasons Restored",
+      "version": "1.0.3",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [
+        {
+          "path": "BepInEx/config/com.fums.seasonsrestored.cfg",
+          "content": "IyMgU2V0dGluZ3MgZmlsZSB3YXMgY3JlYXRlZCBieSBwbHVnaW4gRnVtcy1TZWFzb25zUmVzdG9yZWQgdjEuMC4zDQojIyBQbHVnaW4gR1VJRDogY29tLmZ1bXMuc2Vhc29uc3Jlc3RvcmVkDQoNCltTZWFzb25zIFJlc3RvcmVkXQ0KDQojIyBPbjogcmFpZHMgbG9vayBsaWtlIHRoZWlyIHNlYXNvbiwgd2l0aCBzbm93IGluIHdpbnRlciBhbmQgZ3JlZW4gaW4gc3VtbWVyLiBPZmY6IGFsd2F5cyBhdXR1bW4sIGFzIHRoZSBnYW1lIGNvbWVzLiBUaGUgc2Vhc29uIGl0c2VsZiBpcyBjaG9zZW4gaW4gdGhlIHNlcnZlciBtb2QncyBjb25maWcuanNvbmMuIENvdW50cyBmcm9tIHRoZSBuZXh0IHJhaWQuDQojIFNldHRpbmcgdHlwZTogQm9vbGVhbg0KIyBEZWZhdWx0IHZhbHVlOiB0cnVlDQpTaG93IHRoZSBzZWFzb25zID0gdHJ1ZQ0KDQojIyBJbiB3aW50ZXIsIHNub3cgb24gcm9hZHMsIHJvb2ZzLCBjYXJzIGFuZCBvdGhlciBvYmplY3RzLCBub3Qgb25seSBvbiB0aGUgZ3JvdW5kLg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogdHJ1ZQ0KU25vdyBvbiBldmVyeXRoaW5nID0gdHJ1ZQ0KDQojIyAwOiBubyBmb2cuIDE6IG5vcm1hbC4gMjogdHdpY2UgYXMgdGhpY2suDQojIFNldHRpbmcgdHlwZTogU2luZ2xlDQojIERlZmF1bHQgdmFsdWU6IDENCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDINCkZvZyA9IDENCg0KIyMgSG93IGhhcmQgdGhlIHJhaW4gbG9va3MuIDA6IG5vbmUgdG8gc2VlLiAxOiBub3JtYWwuIDI6IHR3aWNlIGFzIGhhcmQuDQojIFNldHRpbmcgdHlwZTogU2luZ2xlDQojIERlZmF1bHQgdmFsdWU6IDENCiMgQWNjZXB0YWJsZSB2YWx1ZSByYW5nZTogRnJvbSAwIHRvIDINClJhaW4gPSAxDQoNCiMjIEhvdyBoYXJkIHRoZSBzbm93IGZhbGxzLiAwOiBub25lIHRvIHNlZS4gMTogbm9ybWFsLiA1OiBldmVuIGxpZ2h0IHNub3cgY29tZXMgZG93biBhcyBoYXJkIGFzIHRoZSBnYW1lIGNhbiBkcmF3IGl0Lg0KIyBTZXR0aW5nIHR5cGU6IFNpbmdsZQ0KIyBEZWZhdWx0IHZhbHVlOiAxDQojIEFjY2VwdGFibGUgdmFsdWUgcmFuZ2U6IEZyb20gMCB0byA1DQpTbm93ZmFsbCA9IDENCg0KIyMgRm9yIGZpbmRpbmcgZmF1bHRzOiBsb2cgdGhlIHdlYXRoZXIgZXZlcnkgZmV3IHNlY29uZHMgaW4gYSByYWlkLg0KIyBTZXR0aW5nIHR5cGU6IEJvb2xlYW4NCiMgRGVmYXVsdCB2YWx1ZTogZmFsc2UNCkxvZyB3ZWF0aGVyID0gZmFsc2UNCg0K"
+        }
+      ],
+      "leftOut": []
+    },
+    {
+      "modId": 1343,
+      "versionId": 17795,
+      "guid": "com.terkoiz.skipper",
+      "name": "Skipper",
+      "version": "1.1.6",
+      "enabled": true,
+      "dependsOn": [],
+      "settings": [
+        {
+          "path": "BepInEx/config/com.terkoiz.skipper.cfg",
+          "content": "IyMgU2V0dGluZ3MgZmlsZSB3YXMgY3JlYXRlZCBieSBwbHVnaW4gVGVya29pei5Ta2lwcGVyIHYxLjEuNg0KIyMgUGx1Z2luIEdVSUQ6IGNvbS50ZXJrb2l6LnNraXBwZXINCg0KW01haW5dDQoNCiMjIEdsb2JhbCBtb2QgdG9nZ2xlLiBXaWxsIG5lZWQgdG8gcmUtb3BlbiB0aGUgcXVlc3Qgd2luZG93IGZvciB0aGUgc2V0dGluZyBjaGFuZ2UgdG8gdGFrZSBlZmZlY3QuDQojIFNldHRpbmcgdHlwZTogQm9vbGVhbg0KIyBEZWZhdWx0IHZhbHVlOiB0cnVlDQoxLiBFbmFibGVkID0gdHJ1ZQ0KDQojIyBJZiBlbmFibGVkLCB0aGUgU2tpcCBidXR0b24gd2lsbCBhbHdheXMgYmUgdmlzaWJsZS4NCiMgU2V0dGluZyB0eXBlOiBCb29sZWFuDQojIERlZmF1bHQgdmFsdWU6IGZhbHNlDQoyLiBBbHdheXMgZGlzcGxheSBTa2lwIGJ1dHRvbiA9IGZhbHNlDQoNCiMjIEhvbGRpbmcgZG93biB0aGlzIGtleSB3aWxsIG1ha2UgdGhlIFNraXAgYnV0dG9ucyBhcHBlYXIuDQojIFNldHRpbmcgdHlwZTogS2V5Ym9hcmRTaG9ydGN1dA0KIyBEZWZhdWx0IHZhbHVlOiBMZWZ0Q29udHJvbA0KMy4gRGlzcGxheSBob3RrZXkgPSBMZWZ0Q29udHJvbA0KDQo="
+        }
+      ],
+      "leftOut": []
+    }
+  ],
+  "handMods": [
+    {
+      "name": "Fika.Core",
+      "version": "3.0.0",
+      "path": "BepInEx/plugins/Fika",
+      "guids": [
+        "com.fika.core"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "server",
+      "version": "3.0.0",
+      "path": "SPT_Runtime/user/mods/fika-server",
+      "guids": [
+        "Fika"
+      ],
+      "enabled": true
+    }
+  ]
+}

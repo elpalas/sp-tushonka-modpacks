@@ -26,6 +26,59 @@
         }
       ],
       "handMods": []
+    },
+    {
+      "id": 2,
+      "name": "Modpack: raider",
+      "author": "j23rl07",
+      "authorId": 45244351,
+      "description": "Modpack: raider",
+      "sptVersion": "5.0.0",
+      "revision": 1,
+      "updatedAt": "2026-12-28T15:53:27.346Z",
+      "sha256": "20a01dd033ef38e7fc883182ce3aad4743e4d6006fd682b8ea3aad4bb951f4ab",
+      "mods": [
+        {
+          "name": "Bosses Have Gp Coins",
+          "version": "2.0.0"
+        },
+        {
+          "name": "Bosses Have Lega Medals",
+          "version": "3.0.0"
+        },
+        {
+          "name": "Bosses Have TarCoins",
+          "version": "1.0.1"
+        },
+        {
+          "name": "BossNotifier",
+          "version": "2.0.0"
+        },
+        {
+          "name": "FIR Fence Purchases",
+          "version": "1.2.0"
+        },
+        {
+          "name": "Lots of Loot Redux",
+          "version": "5.0.0"
+        },
+        {
+          "name": "No Pmc Truce",
+          "version": "2.3.2"
+        },
+        {
+          "name": "Seasons Restored",
+          "version": "1.0.3"
+        },
+        {
+          "name": "Skipper",
+          "version": "1.1.6"
+        }
+      ],
+      "handMods": [
+        "Fika.Core",
+        "server"
+      ]
     }
   ]
 }
